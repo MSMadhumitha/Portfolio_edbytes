@@ -1,0 +1,99 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 0;
+    color: #263247;
+    background: #f5f7fc;
+}
+
+header {
+    max-width: 56rem;
+    margin: 35px auto 20px;
+    padding: 35px 25px;
+    text-align: center;
+    background: #263b63;
+    color: white;
+    border-radius: 16px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.3rem;
+}
+
+main {
+    max-width: 56rem;
+    margin: auto;
+    padding: 15px 20px 40px;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #263b63;
+    margin-top: 0;
+    border-bottom: 2px solid #e5eaf3;
+    padding-bottom: 10px;
+}
+
+.card {
+    padding: 20px;
+    background: #f0f4fb;
+    border-radius: 12px;
+    border-left: 5px solid #5479b8;
+}
+
+.card h3 {
+    color: #263b63;
+    margin-top: 0;
+}
+
+.card a {
+    display: inline-block;
+    background: #263b63;
+    color: white;
+    padding: 9px 18px;
+    text-decoration: none;
+    border-radius: 7px;
+    margin-top: 8px;
+}
+
+.card a:hover {
+    background: #405d91;
+}
+
+:focus-visible {
+    outline: 3px solid #154c79;
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    header {
+        margin: 15px 12px;
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    main {
+        padding: 10px 12px 30px;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
